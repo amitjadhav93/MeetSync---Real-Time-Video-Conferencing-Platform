@@ -27,11 +27,11 @@ Building real-time video communication from scratch involves problems most apps 
 
 ---
 
-## 📸 Screenshots
+<!--## 📸 Screenshots
 
 ![](./Readme_Images/landing.png)
 
-![](./Readme_Images/videocall.png)
+![](./Readme_Images/videocall.png) -->
 
 ---
 
@@ -177,6 +177,3 @@ App will be available at → [http://localhost:3000](http://localhost:3000)
 
 ---
 
-## License
-
-MIT

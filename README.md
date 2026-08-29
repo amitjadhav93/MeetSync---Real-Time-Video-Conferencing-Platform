@@ -33,8 +33,6 @@ Building real-time video communication from scratch involves problems most apps 
 
 ![](./Readme_Images/videocall.png) -->
 
----
-
 ## 🛠️ Tech Stack
 
 ### 🌐 Frontend
